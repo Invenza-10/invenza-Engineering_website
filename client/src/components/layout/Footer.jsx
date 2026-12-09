@@ -1,5 +1,6 @@
 import styles from "./Footer.module.css";
 import Logo from "@/assets/logo/logo.svg?react";
+import genLabLogo from "@/assets/logo/GenLab White Logo.png";
 import { FaLinkedinIn, FaInstagram, FaWhatsapp } from "react-icons/fa";
 import { Link, useLocation } from "react-router-dom";
 
@@ -105,7 +106,20 @@ function Footer() {
       </div>
 
       <div className={styles.footerBottom}>
-        © Copyright 2026, All Rights Reserved by Invenza Engineering
+        <div>© Copyright 2026, All Rights Reserved by Invenza Engineering</div>
+        <a
+          href="https://www.genlab.cc/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className={styles.developedBy}
+        >
+          <span>Developed by</span>
+          <img
+            src={genLabLogo}
+            alt="GenLab"
+            className={styles.genLabLogo}
+          />
+        </a>
       </div>
     </footer>
   );
